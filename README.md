@@ -26,11 +26,13 @@ and run manifest used.
 
 ## Data
 
-The frozen v1 data package is the release asset
+The frozen v1 data package,
 `EffluxPumpDB_v1_outputs_SUBMISSION_READY.zip`
 (SHA-256 `0a698cebad44b3fbb7f71a6cd6ff41ee3ece865847f2f6faf14d352bd94736d7`),
-archived on Zenodo under CC BY-SA 3.0. Start with
-`data/interactions_primary.csv`; see `DATA_DICTIONARY.md`.
+is committed in this repository (from v1.0.1) and attached to the GitHub
+release, so the Zenodo archive contains the complete data package together
+with the notebook, licences and metadata, under CC BY-SA 3.0. Unzip it and
+start with `data/interactions_primary.csv`; see `DATA_DICTIONARY.md`.
 
 ## Licences
 

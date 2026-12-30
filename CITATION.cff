@@ -27,7 +27,7 @@ authors:
   - family-names: Pereira
     given-names: Evna
     affiliation: "ECTS, Lusofona University, Lisbon"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-30
 repository-code: "https://github.com/festusoladayoonline-debug/effluxpumpdb"
 license: CC-BY-SA-3.0
