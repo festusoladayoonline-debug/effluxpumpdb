@@ -21,6 +21,9 @@ authors:
   - family-names: Tsegba
     given-names: Torkuma Solomon
     affiliation: "Benue State University Makurdi"
+  - family-names: Labulo
+    given-names: Ayomide Hassan
+    affiliation: "Department of Chemistry, Faculty of Science, Federal University of Lafia, Lafia, Nigeria"
   - family-names: Ogunleye
     given-names: Joshua Afolabi
     affiliation: "ECTS, Lusofona University, Lisbon"
@@ -30,7 +33,7 @@ authors:
   - family-names: Pereira
     given-names: Evna
     affiliation: "ECTS, Lusofona University, Lisbon"
-version: 1.0.2
+version: 1.0.3
 date-released: 2026-12-30
 repository-code: "https://github.com/festusoladayoonline-debug/effluxpumpdb"
 license: CC-BY-SA-3.0
