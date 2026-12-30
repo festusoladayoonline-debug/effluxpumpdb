@@ -47,5 +47,5 @@ start with `data/interactions_primary.csv`; see `DATA_DICTIONARY.md`.
 
 Festus Oladayo Ogungbemiro; Felix Oladele Okunlola (corresponding);
 Love Amarachi Onyekwere; Jane Oowo Anebi; Peace Abiodun Olajide;
-Torkuma Solomon Tsegba; Joshua Afolabi Ogunleye; Evna Pereira.
+Torkuma Solomon Tsegba; Joshua Afolabi Ogunleye; Sesugh Henry Targba; Evna Pereira.
 See `CITATION.cff`.

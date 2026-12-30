@@ -24,10 +24,13 @@ authors:
   - family-names: Ogunleye
     given-names: Joshua Afolabi
     affiliation: "ECTS, Lusofona University, Lisbon"
+  - family-names: Targba
+    given-names: Sesugh Henry
+    affiliation: "Department of Chemistry, Benue State University Makurdi"
   - family-names: Pereira
     given-names: Evna
     affiliation: "ECTS, Lusofona University, Lisbon"
-version: 1.0.1
+version: 1.0.2
 date-released: 2026-12-30
 repository-code: "https://github.com/festusoladayoonline-debug/effluxpumpdb"
 license: CC-BY-SA-3.0
