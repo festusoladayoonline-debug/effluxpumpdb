@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use EffluxPumpDB, please cite the version used and its Zenodo DOI."
+title: "EffluxPumpDB v1: a cross-kingdom compound-efflux pump interaction database"
+authors:
+  - family-names: Ogungbemiro
+    given-names: Festus Oladayo
+    affiliation: "ECTS, Lusofona University, Lisbon; Benue State University Makurdi"
+  - family-names: Okunlola
+    given-names: Felix Oladele
+    affiliation: "Nile University of Nigeria, Abuja"
+    orcid: "https://orcid.org/0000-0002-5471-2375"
+  - family-names: Onyekwere
+    given-names: Love Amarachi
+    affiliation: "ECTS, Lusofona University, Lisbon"
+  - family-names: Anebi
+    given-names: Jane Oowo
+    affiliation: "Benue State University Makurdi"
+  - family-names: Olajide
+    given-names: Peace Abiodun
+    affiliation: "Precious Cornerstone University, Ibadan"
+  - family-names: Tsegba
+    given-names: Torkuma Solomon
+    affiliation: "Benue State University Makurdi"
+  - family-names: Ogunleye
+    given-names: Joshua Afolabi
+    affiliation: "ECTS, Lusofona University, Lisbon"
+  - family-names: Pereira
+    given-names: Evna
+    affiliation: "ECTS, Lusofona University, Lisbon"
+version: 1.0.0
+date-released: 2026-12-30
+repository-code: "https://github.com/festusoladayoonline-debug/effluxpumpdb"
+license: CC-BY-SA-3.0
+keywords:
+  - efflux pump
+  - multidrug resistance
+  - antimicrobial resistance
+  - database
