@@ -5,6 +5,7 @@ authors:
   - family-names: Ogungbemiro
     given-names: Festus Oladayo
     affiliation: "ECTS, Lusofona University, Lisbon; Benue State University Makurdi"
+    orcid: "https://orcid.org/0009-0003-2322-9887"
   - family-names: Okunlola
     given-names: Felix Oladele
     affiliation: "Nile University of Nigeria, Abuja"
@@ -12,29 +13,37 @@ authors:
   - family-names: Onyekwere
     given-names: Love Amarachi
     affiliation: "ECTS, Lusofona University, Lisbon"
+    orcid: "https://orcid.org/0009-0001-9876-2585"
   - family-names: Anebi
     given-names: Jane Oowo
     affiliation: "Benue State University Makurdi"
+    orcid: "https://orcid.org/0009-0007-8914-8851"
   - family-names: Olajide
     given-names: Peace Abiodun
     affiliation: "Precious Cornerstone University, Ibadan"
+    orcid: "https://orcid.org/0000-0002-7818-5223"
   - family-names: Tsegba
     given-names: Torkuma Solomon
     affiliation: "Benue State University Makurdi"
+    orcid: "https://orcid.org/0009-0002-4743-3383"
   - family-names: Labulo
     given-names: Ayomide Hassan
     affiliation: "Department of Chemistry, Faculty of Science, Federal University of Lafia, Lafia, Nigeria"
+    orcid: "https://orcid.org/0000-0003-3236-5576"
   - family-names: Ogunleye
     given-names: Joshua Afolabi
     affiliation: "ECTS, Lusofona University, Lisbon"
+    orcid: "https://orcid.org/0009-0000-4438-6337"
   - family-names: Targba
     given-names: Sesugh Henry
     affiliation: "Department of Chemistry, Benue State University Makurdi"
+    orcid: "https://orcid.org/0009-0009-0733-1463"
   - family-names: Pereira
     given-names: Evna
     affiliation: "ECTS, Lusofona University, Lisbon"
-version: 1.0.3
-date-released: 2026-12-30
+    orcid: "https://orcid.org/0009-0009-5109-3546"
+version: 1.0.4
+date-released: 2026-12-31
 repository-code: "https://github.com/festusoladayoonline-debug/effluxpumpdb"
 license: CC-BY-SA-3.0
 keywords:
